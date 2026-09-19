@@ -1,7 +1,6 @@
-<$php
-include "valida_cookies.inc
+<?php
+include "valida_cookies.inc";
 ?>
-
 <!DOCTYPE html>
 <html lang="PT-BR">
 <head>
@@ -10,9 +9,8 @@ include "valida_cookies.inc
     <title>Validação de Cookies</title>
 </head>
 <body>
-    seja bem-vindo a aula!!!<br>
-    Coloque o conteúdo do seu site nesse espaço<br>
-    <p><a href="logout.php"></a></p>
-
+    Seja bem-vindo ao meu site!!!<br>
+    Coloque o conteúdo do seu site aqui neste espaço<br>
+    <p><a href="logout.php">Logout</a></p>
 </body>
 </html>
